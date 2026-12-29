@@ -1,0 +1,54 @@
+.cart-summary-container {
+  display: flex;
+  flex-direction: column;
+  align-self: flex-end;
+}
+
+.order-total-value {
+  color: #171f46;
+  font-family: 'Roboto';
+  font-size: 24px;
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+
+.order-total-label {
+  color: #616e7c;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.total-items {
+  color: #616e7c;
+  font-size: 16px;
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+.checkout-button {
+  color: #ffffff;
+  background-color: #3b82f6;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  border-radius: 4px;
+  padding: 12px 24px;
+  cursor: pointer;
+  outline: none;
+}
+
+/* Responsive display helper classes matching your component */
+
+/* Mobile view: Hide on screens wider than 767px */
+@media screen and (min-width: 768px) {
+  .d-sm-none {
+    display: none;
+  }
+}
+
+/* Desktop view: Hide on screens narrower than 768px */
+@media screen and (max-width: 767px) {
+  .d-lg-none {
+    display: none;
+  }
+}
